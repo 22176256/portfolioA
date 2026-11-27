@@ -1,0 +1,195 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Member Registration Portal</title>
+</head>
+
+<body>
+    <header>
+        <img src="logo.png" alt="Website Logo">
+        <h1>Community Member Registration Portal</h1>
+
+        <nav>
+            <ul>
+                <li><a href="page1.html">Home (Page 1)</a></li>
+                <li><a href="page2.html">About Me (Page 2)</a></li>
+                <li><a href="page3.html">Markup Guide (Page 3)</a></li>
+                <li><a href="page4.html">Register (Page 4)</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <hr>
+
+    <main>
+        <h2>Create Your Account</h2>
+
+        <form id="registration-form" action="https://httpbin.org/post" method="post" novalidate>
+
+            <div id="error-container"></div>
+
+            <!-- Section 1: Personal Details -->
+            <fieldset>
+                <legend>Section 1: Personal Profile Information</legend>
+
+                <label for="fullname">Full Legal Name:</label>
+                <input type="text" id="fullname" name="fullname"
+                       placeholder="e.g. Jane Smith" required>
+                <small>Enter your first and last name.</small>
+
+                <br><br>
+
+                <label for="email">Primary Email Address:</label>
+                <input type="email" id="email" name="email"
+                       placeholder="name@example.com" required>
+                <small>Your email must be valid.</small>
+
+                <br><br>
+
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone" name="phone"
+                       pattern="[0-9]{10}"
+                       placeholder="0412345678">
+                <small>Enter a 10-digit Australian phone number.</small>
+
+                <br><br>
+
+                <label for="dob">Date of Birth:</label>
+                <input type="date" id="dob" name="dob" required>
+
+                <br><br>
+
+                <label for="gender">Gender Identity:</label>
+                <select id="gender" name="gender">
+                    <option value="">Prefer not to say</option>
+                    <option value="female">Female</option>
+                    <option value="male">Male</option>
+                    <option value="nonbinary">Non-binary</option>
+                    <option value="other">Other</option>
+                </select>
+            </fieldset>
+
+            <br>
+
+            <!-- Section 2: Account & Plan -->
+            <fieldset>
+                <legend>Section 2: Account Security & Plan Selection</legend>
+
+                <label for="username">Preferred Username:</label>
+                <input type="text" id="username" name="username"
+                       minlength="4" required>
+
+                <br><br>
+
+                <label for="password">Account Password:</label>
+                <input type="password" id="password" name="password"
+                       minlength="8" required>
+                <small>Minimum 8 characters.</small>
+
+                <br><br>
+
+                <p>Select Membership Tier:</p>
+
+                <input type="radio" id="free" name="tier"
+                       value="community" required>
+                <label for="free">Community Tier (Free)</label>
+
+                <br>
+
+                <input type="radio" id="pro" name="tier"
+                       value="pro">
+                <label for="pro">Pro Tier ($12/mo)</label>
+
+                <br>
+
+                <input type="radio" id="enterprise" name="tier"
+                       value="enterprise">
+                <label for="enterprise">Enterprise Tier ($49/mo)</label>
+
+                <br><br>
+
+                <label for="experience">Coding Experience (0-10):</label>
+                <input type="range" id="experience" name="experience"
+                       min="0" max="10" value="5">
+            </fieldset>
+
+            <p id="annual-cost-message"></p>
+
+            <br>
+
+            <!-- Section 3: Preferences & Terms -->
+            <fieldset>
+                <legend>Section 3: Communication Preferences & Legal Terms</legend>
+
+                <label for="role">Primary Occupation / Professional Role:</label>
+
+                <select id="role" name="role">
+                    <option value="student">Full-Time Student</option>
+                    <option value="frontend">Frontend Developer</option>
+                    <option value="fullstack">Full-stack Engineer</option>
+                    <option value="designer">UI/UX Designer</option>
+                    <option value="other">Other Professional</option>
+                </select>
+
+                <br><br>
+
+                <p>Subscriptions & Email Updates:</p>
+
+                <input type="checkbox" id="newsletter" name="newsletter">
+                <label for="newsletter">Weekly Technical Newsletter</label>
+
+                <input type="checkbox" id="events" name="events">
+                <label for="events">Upcoming Live Webinar Announcements & Invites</label>
+
+                <input type="checkbox" id="updates" name="updates">
+                <label for="updates">Product Release Notes & Platform Security Updates</label>
+
+                <br><br>
+
+                <label for="comments">Short Bio / Learning Goals:</label>
+                <br>
+                <textarea id="comments" name="bio" rows="4" cols="40"
+                          placeholder="Tell us about yourself and your learning goals"></textarea>
+
+                <br><br>
+
+                <input type="checkbox" id="terms" name="terms" required>
+                <label for="terms">
+                    I have read and agree to the Terms of Service
+                    and Privacy Policy
+                </label>
+
+                <p>
+                    <small>
+                        Privacy Notice: Your personal information
+                        will only be used for account registration
+                        and communication preferences.
+                    </small>
+                </p>
+            </fieldset>
+
+            <br>
+
+            <button type="submit">Submit Account Application</button>
+            <button type="reset">Clear Form Entries</button>
+
+        </form>
+    </main>
+
+    <hr>
+
+    <p>
+        <a href="page1.html">Return to Home Landing Page (Page 1)</a>
+    </p>
+
+    <footer>
+        <p>&copy; 2026 My Web Project. Page 4 of 4.</p>
+    </footer>
+
+    <script src="js/form.js"></script>
+</body>
+</html>
