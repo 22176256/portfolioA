@@ -62,6 +62,7 @@ function handleFormSubmit(event) {
     const passwordValue = document.getElementById("password").value;
     const terms = document.getElementById("terms").checked;
 
+    
     const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
     if (fullname.length < 2) {
