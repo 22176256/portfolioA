@@ -32,149 +32,144 @@
 
             <div id="error-container"></div>
 
-            <!-- Section 1: Personal Details -->
             <fieldset>
                 <legend>Section 1: Personal Profile Information</legend>
 
-                <label for="fullname">Full Legal Name:</label>
-                <input type="text" id="fullname" name="fullname"
-                       placeholder="e.g. Jane Smith" required>
-                <small>Enter your first and last name.</small>
+                <div class="form-row">
+                    <label for="fullname">Full Legal Name:</label>
+                    <input type="text" id="fullname" name="fullname"
+                           placeholder="e.g. Jane Smith" required>
+                    <small class="hint">Enter your first and last name.</small>
+                </div>
 
-                <br><br>
+                <div class="form-row">
+                    <label for="email">Primary Email Address:</label>
+                    <input type="email" id="email" name="email"
+                           placeholder="name@example.com" required>
+                    <small class="hint">Your email must be valid.</small>
+                </div>
 
-                <label for="email">Primary Email Address:</label>
-                <input type="email" id="email" name="email"
-                       placeholder="name@example.com" required>
-                <small>Your email must be valid.</small>
+                <div class="form-row">
+                    <label for="phone">Phone Number:</label>
+                    <input type="tel" id="phone" name="phone"
+                           pattern="[0-9]{10}" placeholder="0412345678">
+                    <small class="hint">Enter a 10-digit Australian phone number.</small>
+                </div>
 
-                <br><br>
+                <div class="form-row">
+                    <label for="dob">Date of Birth:</label>
+                    <input type="date" id="dob" name="dob" required>
+                </div>
 
-                <label for="phone">Phone Number:</label>
-                <input type="tel" id="phone" name="phone"
-                       pattern="[0-9]{10}"
-                       placeholder="0412345678">
-                <small>Enter a 10-digit Australian phone number.</small>
-
-                <br><br>
-
-                <label for="dob">Date of Birth:</label>
-                <input type="date" id="dob" name="dob" required>
-
-                <br><br>
-
-                <label for="gender">Gender Identity:</label>
-                <select id="gender" name="gender">
-                    <option value="">Prefer not to say</option>
-                    <option value="female">Female</option>
-                    <option value="male">Male</option>
-                    <option value="nonbinary">Non-binary</option>
-                    <option value="other">Other</option>
-                </select>
+                <div class="form-row">
+                    <label for="gender">Gender Identity:</label>
+                    <select id="gender" name="gender">
+                        <option value="">Prefer not to say</option>
+                        <option value="female">Female</option>
+                        <option value="male">Male</option>
+                        <option value="nonbinary">Non-binary</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
             </fieldset>
 
-            <br>
-
-            <!-- Section 2: Account & Plan -->
             <fieldset>
-                <legend>Section 2: Account Security & Plan Selection</legend>
+                <legend>Section 2: Account Security &amp; Plan Selection</legend>
 
-                <label for="username">Preferred Username:</label>
-                <input type="text" id="username" name="username"
-                       minlength="4" required>
+                <div class="form-row">
+                    <label for="username">Preferred Username:</label>
+                    <input type="text" id="username" name="username"
+                           minlength="4" required>
+                </div>
 
-                <br><br>
-
-                <label for="password">Account Password:</label>
-                <input type="password" id="password" name="password"
-                       minlength="8" required>
-                <small>Minimum 8 characters.</small>
-
-                <br><br>
+                <div class="form-row">
+                    <label for="password">Account Password:</label>
+                    <input type="password" id="password" name="password"
+                           minlength="8" required>
+                    <small class="hint">Minimum 8 characters.</small>
+                </div>
 
                 <p>Select Membership Tier:</p>
 
-                <input type="radio" id="free" name="tier"
-                       value="community" required>
-                <label for="free">Community Tier (Free)</label>
+                <div class="form-row">
+                    <input type="radio" id="free" name="tier"
+                           value="community" required>
+                    <label for="free">Community Tier (Free)</label>
+                </div>
 
-                <br>
+                <div class="form-row">
+                    <input type="radio" id="pro" name="tier"
+                           value="pro">
+                    <label for="pro">Pro Tier ($12/mo)</label>
+                </div>
 
-                <input type="radio" id="pro" name="tier"
-                       value="pro">
-                <label for="pro">Pro Tier ($12/mo)</label>
+                <div class="form-row">
+                    <input type="radio" id="enterprise" name="tier"
+                           value="enterprise">
+                    <label for="enterprise">Enterprise Tier ($49/mo)</label>
+                </div>
 
-                <br>
-
-                <input type="radio" id="enterprise" name="tier"
-                       value="enterprise">
-                <label for="enterprise">Enterprise Tier ($49/mo)</label>
-
-                <br><br>
-
-                <label for="experience">Coding Experience (0-10):</label>
-                <input type="range" id="experience" name="experience"
-                       min="0" max="10" value="5">
+                <div class="form-row">
+                    <label for="experience">Coding Experience (0-10):</label>
+                    <input type="range" id="experience" name="experience"
+                           min="0" max="10" value="5">
+                </div>
             </fieldset>
 
             <p id="annual-cost-message"></p>
 
-            <br>
-
-            <!-- Section 3: Preferences & Terms -->
             <fieldset>
-                <legend>Section 3: Communication Preferences & Legal Terms</legend>
+                <legend>Section 3: Communication Preferences &amp; Legal Terms</legend>
 
-                <label for="role">Primary Occupation / Professional Role:</label>
+                <div class="form-row">
+                    <label for="role">Primary Occupation / Professional Role:</label>
+                    <select id="role" name="role">
+                        <option value="student">Full-Time Student</option>
+                        <option value="frontend">Frontend Developer</option>
+                        <option value="fullstack">Full-stack Engineer</option>
+                        <option value="designer">UI/UX Designer</option>
+                        <option value="other">Other Professional</option>
+                    </select>
+                </div>
 
-                <select id="role" name="role">
-                    <option value="student">Full-Time Student</option>
-                    <option value="frontend">Frontend Developer</option>
-                    <option value="fullstack">Full-stack Engineer</option>
-                    <option value="designer">UI/UX Designer</option>
-                    <option value="other">Other Professional</option>
-                </select>
+                <p>Subscriptions &amp; Email Updates:</p>
 
-                <br><br>
+                <div class="form-row">
+                    <input type="checkbox" id="newsletter" name="newsletter">
+                    <label for="newsletter">Weekly Technical Newsletter</label>
+                </div>
 
-                <p>Subscriptions & Email Updates:</p>
+                <div class="form-row">
+                    <input type="checkbox" id="events" name="events">
+                    <label for="events">Upcoming Live Webinar Announcements &amp; Invites</label>
+                </div>
 
-                <input type="checkbox" id="newsletter" name="newsletter">
-                <label for="newsletter">Weekly Technical Newsletter</label>
+                <div class="form-row">
+                    <input type="checkbox" id="updates" name="updates">
+                    <label for="updates">Product Release Notes &amp; Platform Security Updates</label>
+                </div>
 
-                <input type="checkbox" id="events" name="events">
-                <label for="events">Upcoming Live Webinar Announcements & Invites</label>
+                <div class="form-row">
+                    <label for="comments">Short Bio / Learning Goals:</label>
+                    <textarea id="comments" name="bio" rows="4" cols="40"
+                              placeholder="Tell us about yourself and your learning goals"></textarea>
+                </div>
 
-                <input type="checkbox" id="updates" name="updates">
-                <label for="updates">Product Release Notes & Platform Security Updates</label>
-
-                <br><br>
-
-                <label for="comments">Short Bio / Learning Goals:</label>
-                <br>
-                <textarea id="comments" name="bio" rows="4" cols="40"
-                          placeholder="Tell us about yourself and your learning goals"></textarea>
-
-                <br><br>
-
-                <input type="checkbox" id="terms" name="terms" required>
-                <label for="terms">
-                    I have read and agree to the Terms of Service
-                    and Privacy Policy
-                </label>
+                <div class="form-row">
+                    <input type="checkbox" id="terms" name="terms" required>
+                    <label for="terms">I have read and agree to the Terms of Service and Privacy Policy</label>
+                </div>
 
                 <p>
-                    <small>
-                        Privacy Notice: Your personal information
-                        will only be used for account registration
-                        and communication preferences.
-                    </small>
+                    <small>Privacy Notice: Your personal information will only be used for account registration and communication preferences.</small>
                 </p>
             </fieldset>
 
-            <br>
+            <div class="form-row">
+                <span></span>
+                <button type="submit">Submit Account Application</button>
+            </div>
 
-            <button type="submit">Submit Account Application</button>
             <button type="reset">Clear Form Entries</button>
 
         </form>

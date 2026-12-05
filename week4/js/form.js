@@ -63,7 +63,9 @@ function handleFormSubmit(event) {
     const terms = document.getElementById("terms").checked;
 
     
+    
     const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
 
     if (fullname.length < 2) {
         errors.push("Full Legal Name must have at least 2 characters.");
